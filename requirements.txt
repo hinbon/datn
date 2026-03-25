@@ -1,0 +1,6 @@
+numpy
+opencv-python
+openai
+ai2thor==5.0.0
+pillow
+matplotlib

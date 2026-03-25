@@ -1,0 +1,34 @@
+[
+  {
+    "step": 1, "action": "FindObject","object": "Potato"
+  },
+{
+    "step": 2, "action": "MoveTo",
+    "object": "Potato"
+  },
+  {
+    "step": 3,
+    "action": "PickupObject",
+    "object": "Potato"
+  },
+  {
+    "step": 4,
+    "action": "MoveTo",
+    "object": "SinkBasin"
+  },
+  {
+    "step": 5,
+    "action": "PutObject",
+    "object": "SinkBasin"
+  },
+  {
+    "step": 6,
+    "action": "ToggleOn",
+    "object": "Faucet"
+  },
+  {
+    "step": 7,
+    "action": "ToggleOff",
+    "object": "Faucet"
+  }
+]

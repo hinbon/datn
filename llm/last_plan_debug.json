@@ -1,0 +1,32 @@
+[
+  {
+    "step": 1,
+    "action": "FindObject",
+    "object": "Pot"
+  },
+  {
+    "step": 2,
+    "action": "MoveTo",
+    "object": "Pot"
+  },
+  {
+    "step": 3,
+    "action": "PickupObject",
+    "object": "Pot"
+  },
+  {
+    "step": 4,
+    "action": "FindObject",
+    "object": "StoveBurner"
+  },
+  {
+    "step": 5,
+    "action": "MoveTo",
+    "object": "StoveBurner"
+  },
+  {
+    "step": 6,
+    "action": "PutObject",
+    "object": "StoveBurner"
+  }
+]
